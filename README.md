@@ -40,5 +40,8 @@ This project focuses on transforming raw sales data into meaningful business ins
 Special thanks to @Satish Dhawale and Skill Course for their guidance and support.
 
 ---
+## Download Excel Dashboard
+
+[Click here to download the Excel Dashboard](Dashboard.xlsx)
 
 **Created by:** Jyotsna Chawan
